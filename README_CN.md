@@ -11,7 +11,7 @@
 
 <p align="center">
   <a href="https://rm.byteage.com/zh/download"><b>下载</b></a> ·
-  <a href="https://rm.byteage.com/zh">官网</a> ·
+  <a href="https://rm.byteage.com/">官网</a> ·
   <a href="https://rm.byteage.com/zh/pricing">价格</a> ·
   <a href="https://rm.byteage.com/zh/docs/getting-started">使用说明</a> ·
   <a href="README.md">English</a>
@@ -89,7 +89,7 @@ https://github.com/user-attachments/assets/dc993765-aeea-4d7c-ba71-9857e96bb9a3
 
 ## 相关链接
 
-- [官网](https://rm.byteage.com/zh)
+- [官网](https://rm.byteage.com/)
 - [使用说明](https://rm.byteage.com/zh/docs/getting-started)
 - [插件开发指南](https://rm.byteage.com/zh/docs/guide)
 - [更新日志](https://rm.byteage.com/zh/changelog)
