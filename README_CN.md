@@ -52,7 +52,7 @@ https://github.com/user-attachments/assets/dc993765-aeea-4d7c-ba71-9857e96bb9a3
 
 ## 下载与价格
 
-- 支持 macOS 11 及以上
+- 2.8.0 起需要 macOS 12 Monterey 或更高版本。macOS 11 用户可在官网下载页获取 2.7.1。
 - [官网下载](https://rm.byteage.com/zh/download)
 - 月付或买断，功能一样，[价格见官网](https://rm.byteage.com/zh/pricing)
 

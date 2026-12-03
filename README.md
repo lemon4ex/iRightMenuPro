@@ -52,7 +52,7 @@ https://github.com/user-attachments/assets/43c2e4cc-1f17-442a-acb7-85303b07eb2a
 
 ## Download & Pricing
 
-- Requires macOS 11 or later
+- Version 2.8.0 and later require macOS 12 Monterey or later. For macOS 11, get version 2.7.1 from the website's download page.
 - [Download from the website](https://rm.byteage.com/en/download)
 - Monthly or lifetime, same features — [see pricing](https://rm.byteage.com/en/pricing)
 
