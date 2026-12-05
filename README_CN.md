@@ -1,8 +1,10 @@
 <p align="center">
-  <img src="images/favicon-512.png" width="112" alt="iRightMenu Pro 图标">
+  <img src="images/favicon-512.png" width="112" alt="右键工坊（iRightMenu Pro） 图标">
 </p>
 
-<h1 align="center">iRightMenu Pro</h1>
+<h1 align="center">右键工坊</h1>
+
+<p align="center"><b>右键工坊（iRightMenu Pro）</b>是一款可定制的 macOS 访达右键菜单工具，支持常用操作、脚本和 Lua 插件。</p>
 
 <p align="center">
   <b>Mac 的右键菜单，本该这么好用</b><br>
@@ -17,7 +19,7 @@
   <a href="README.md">English</a>
 </p>
 
-<p align="center"><sub>iRightMenu Pro 是商业软件，不开源。这个仓库是它的产品页和问题反馈区，没有源代码。</sub></p>
+<p align="center"><sub>右键工坊 是商业软件，不开源。这个仓库是它的产品页和问题反馈区，没有源代码。</sub></p>
 
 https://github.com/user-attachments/assets/dc993765-aeea-4d7c-ba71-9857e96bb9a3
 
@@ -58,13 +60,13 @@ https://github.com/user-attachments/assets/dc993765-aeea-4d7c-ba71-9857e96bb9a3
 
 ## 问题反馈
 
-本仓库收集 iRightMenu Pro 的 Bug 反馈和功能建议。
+本仓库收集 右键工坊 的 Bug 反馈和功能建议。
 
 ### Bug 报告
 
 请用 [Bug 报告](../../issues/new?template=bug_report.yml) 模板提交，附上：
 
-- macOS 版本、iRightMenu Pro 版本（设置 → 关于）、从哪里安装的（官网 / App Store）
+- macOS 版本、右键工坊 版本（设置 → 关于）、从哪里安装的（官网 / App Store）
 - 重现步骤
 - 期望行为与实际行为
 - 截图或录屏（如有）

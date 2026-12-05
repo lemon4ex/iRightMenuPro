@@ -4,6 +4,8 @@
 
 <h1 align="center">iRightMenu Pro</h1>
 
+<p align="center">Known as 右键工坊 in Chinese.</p>
+
 <p align="center">
   <b>The right-click menu your Mac deserves.</b><br>
   Everything macOS left out, one right-click away.
